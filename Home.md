@@ -19,7 +19,8 @@ This project aims to create a wireless RGB lighting system where you can set pat
 ## BLE
 Upon startup, the ESP32 initializes a BLE protocol. Using a custom callback class 'MyBLECallbacks', the device waits to receive the SSID and password for Wi-Fi connection from the user's phone.
 
-![image](https://github.com/user-attachments/assets/9c99d517-3888-4178-b44d-b99c031fd93d)
+<img width="696" height="438" alt="354148606-9c99d517-3888-4178-b44d-b99c031fd93d" src="https://github.com/user-attachments/assets/33fef53f-2d77-4e24-b071-8bc72f5dd533" />
+
 
 
 ## MQTT
