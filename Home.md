@@ -167,9 +167,10 @@ We then check if the ID is already present or not, and, if it is new, we update 
 <img width="687" height="51" alt="355029133-e898e20a-fc0b-42e0-a52b-7a89726008b4" src="https://github.com/user-attachments/assets/87bf8f62-4be1-488b-af08-54367df3426e" />
 
 ### Read
-The function 'readActionsFromFlash' clears the global Action array with memset then stores the scene corresponding to the given ID and store the number of Actions in said scene in 'com_size'.
+The function 'readActionsFromFlash' clears the global Action array with memset then stores the scene corresponding to the given ID and store the number of Actions in said scen
 
-![image](https://github.com/Fractal-Engineering-SRL/Practica-Mirel-Marineata/assets/64906131/e5267566-7c18-4ab2-a5fd-42e818ee5f83)
+<img width="475" height="101" alt="346509414-e5267566-7c18-4ab2-a5fd-42e818ee5f83" src="https://github.com/user-attachments/assets/254f3ae8-a18e-4a00-95af-8470326e13ca" />
+e in 'com_size'.
 
 ## Tasks
 
