@@ -184,16 +184,15 @@ For running events in parallel to the 'loop' function we use the following tasks
 
 The 'vActionMode' task is created in setup and immediately suspended. After a scene has been pulled from flash, we set 'current_com' to 0 and resume the task. Once we iterate through all the Actions, we suspend the task until it is needed again. 
 
-![image](https://github.com/user-attachments/assets/0f698665-063e-4244-b6b6-b4af0735f313)
-
+<img width="974" height="131" alt="357358410-0f698665-063e-4244-b6b6-b4af0735f313" src="https://github.com/user-attachments/assets/332087a2-049b-4eb4-a8f7-976abe2b6d5c" />
 
 ### Check Time Task
 
 Firstly, we configure the boards internal time to Romania time using NTP:
 
-![image](https://github.com/Fractal-Engineering-SRL/Practica-Mirel-Marineata/assets/64906131/1413485c-616d-493c-a3ee-acff8ebba0c5)
+<img width="405" height="104" alt="346537831-1413485c-616d-493c-a3ee-acff8ebba0c5" src="https://github.com/user-attachments/assets/0b518b57-7726-4ec9-9a70-58b6c9f72e7c" />
 
-![image](https://github.com/Fractal-Engineering-SRL/Practica-Mirel-Marineata/assets/64906131/99a1be52-288a-45d8-a1a4-2bedc80dacd6)
+<img width="624" height="36" alt="346531326-99a1be52-288a-45d8-a1a4-2bedc80dacd6" src="https://github.com/user-attachments/assets/09b5ed83-6e84-41a8-81a4-a3067f9d3d43" />
 
 We then call the 'startTimeTask' to begin our schedules for 'r' (regular) and 'd' (date) Events:
 ```
