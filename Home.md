@@ -107,7 +107,7 @@ Through a node.js server, we upload/fetch a binary while so that we can implemen
 ## Flash memory
 Using the Preferences.h library in setup:
 
-![image](https://github.com/Fractal-Engineering-SRL/Practica-Mirel-Marineata/assets/64906131/15944657-6e9c-49e9-9be5-c92df77b660a)
+<img width="442" height="39" alt="346116807-15944657-6e9c-49e9-9be5-c92df77b660a" src="https://github.com/user-attachments/assets/3ce4ae6c-5007-43e9-a82a-626c814b12e2" />
 
 Before we can read/write we need to generate the key based on the given ID
 
@@ -160,12 +160,11 @@ The function 'writeActionsToFlash' is used to separate the individual Actions fr
 
 After we separated the Actions and stored them in a local Action array, we write them to flash:
 
-![image](https://github.com/Fractal-Engineering-SRL/Practica-Mirel-Marineata/assets/64906131/87705062-85d5-4e0d-96dc-86ed5636e29d)
+<img width="667" height="53" alt="346476840-87705062-85d5-4e0d-96dc-86ed5636e29d" src="https://github.com/user-attachments/assets/78f6289c-be6d-4251-b57e-f1c47ee42560" />
 
 We then check if the ID is already present or not, and, if it is new, we update "nrIDs" and "IDs"
 
-![image](https://github.com/user-attachments/assets/e898e20a-fc0b-42e0-a52b-7a89726008b4)
-
+<img width="687" height="51" alt="355029133-e898e20a-fc0b-42e0-a52b-7a89726008b4" src="https://github.com/user-attachments/assets/87bf8f62-4be1-488b-af08-54367df3426e" />
 
 ### Read
 The function 'readActionsFromFlash' clears the global Action array with memset then stores the scene corresponding to the given ID and store the number of Actions in said scene in 'com_size'.
